@@ -37,4 +37,4 @@ HU-6
 HU-8
 
 ### Tablero Kanban Github
-(Project)[https://github.com/users/jhonsbg/projects/8] 
+[Project](https://github.com/users/jhonsbg/projects/8)
