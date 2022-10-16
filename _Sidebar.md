@@ -2,7 +2,7 @@
 
 ### Inception
 * [Historias de usuario](Historias-de-usuario)
-* [Backlog](HU-001)
+* [Backlog](Backlog)
 
 ### Sprint 1
 * [HU-001](HU-001)
