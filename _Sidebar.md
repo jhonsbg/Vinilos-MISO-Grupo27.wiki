@@ -1,5 +1,4 @@
-### Home
-* [Vinilos](Vinilos)
+[Home Vinilos](Home)
 
 ### Inception
 * [Backlog](Backlog)
