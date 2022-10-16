@@ -6,6 +6,7 @@
 
 ### Sprint 1
 * [HU-1](HU-001)
+* [HU-3](HU-003)
 
 ### Sprint 2
 * 
