@@ -1,6 +1,7 @@
 ### [Home Vinilos](Home)
 
 ### Inception
+* [Historias de usuario]()
 * [Backlog](Backlog)
 
 ### Sprint 1
