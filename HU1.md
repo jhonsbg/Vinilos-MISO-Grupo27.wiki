@@ -3,8 +3,7 @@ Detalle:
 | Identificador           | HU001                          | 
 |-------------------------|--------------------------------| 
 | Nombre                  | Consultar catálogo de álbumes         | 
-| Descripción             | Como usuario visitante quiero navegar el catálogo de los álbumes
-para escoger los que más me interesan | 
+| Descripción             | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | 
 | Criterios de aceptación | El usuario podrá consultar el catálogo con los álbumes disponibles  |
 | | La lista debe de contener la misma cantidad de álbumes de los que se encuentran en la base de datos|
 | | La lista debe de contener la misma cantidad de álbumes de los que se encuentran en la base de datos|
