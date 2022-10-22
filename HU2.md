@@ -4,7 +4,7 @@ Detalle:
 |-------------------------|--------------------------------| 
 | Nombre                  | Consular la información detallada de un álbum| 
 | Descripción             | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | 
-| Criterios de aceptación | El usuario podrá consultar los detalles de un álbum disponibles  |
+| Criterios de aceptación | El usuario podrá consultar los detalles de un álbum  |
 | | Los detalles contienen todos los atributos asociados a un álbum |
 Mockups                 |
 
