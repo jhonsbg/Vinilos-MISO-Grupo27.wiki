@@ -1,7 +1,7 @@
 ### Historias de usuario base
 | Historia de usuario | Puntos de historia |
 |--|--|
-| HU-1 | 2 |
+| [HU-1](HU1) | 2 |
 
 ### Puntos de historia de usuario por HU
 | Historia de usuario | Puntos de historia |
