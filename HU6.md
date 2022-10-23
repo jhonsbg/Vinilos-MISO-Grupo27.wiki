@@ -1,6 +1,6 @@
 Detalle: 
 
-| Identificador           | HU004                          | 
+| Identificador           | HU006                          | 
 |-------------------------|--------------------------------| 
 | Nombre                  | Consultar la información detallada de coleccionista| 
 | Descripción             | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | 
