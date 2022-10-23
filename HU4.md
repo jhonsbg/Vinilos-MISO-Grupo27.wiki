@@ -6,10 +6,9 @@ Detalle:
 | Descripción             | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él | 
 | Criterios de aceptación | El usuario podrá consultar los detalles de un artista|
 | | Los detalles contienen todos los atributos asociados a un artista |
-Mockups                 |
+Mockups                 |![image](https://user-images.githubusercontent.com/68089493/197414517-06c75e64-89e1-4d7a-9917-2c1778b96205.png)
 
 
-### Revisión
 
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
