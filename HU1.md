@@ -6,7 +6,8 @@ Detalle:
 | Descripción             | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | 
 | Criterios de aceptación | El usuario podrá consultar el catálogo con los álbumes disponibles  |
 | | La lista debe de contener la misma cantidad de álbumes de los que se encuentran en la base de datos|
-Mockups                 |
+| Mockups |                ![image](https://user-images.githubusercontent.com/68089493/197414178-9facec62-008a-4053-90ae-3ea3aa67fd96.png) ![image](https://user-images.githubusercontent.com/68089493/197413649-678ec00e-fb08-43ac-b5d2-d710cdaac8bb.png)
+
 
 
 ### Revisión
