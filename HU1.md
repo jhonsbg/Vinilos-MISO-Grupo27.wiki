@@ -10,8 +10,6 @@ Mockups                 |
 
 
 ### Revisión
-
-### Revisión
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
 | Completo      | La historia está completa  | Krishtian Barrera  |
