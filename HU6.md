@@ -6,10 +6,9 @@ Detalle:
 | Descripción             | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | 
 | Criterios de aceptación | El usuario podrá consultar los detalles de un coleccionista|
 | | Los detalles contienen todos los atributos asociados a un coleccionista |
-Mockups                 |
+Mockups                 |![image](https://user-images.githubusercontent.com/68089493/197414573-8af71f5a-b797-411a-b89e-cc240b7d08fe.png)
 
 
-### Revisión
 
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
