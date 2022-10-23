@@ -6,7 +6,8 @@ Detalle:
 | Descripción             | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | 
 | Criterios de aceptación | El usuario podrá consultar los detalles de un álbum  |
 | | Los detalles contienen todos los atributos asociados a un álbum |
-Mockups                 |
+| Mockups                 |![image](https://user-images.githubusercontent.com/68089493/197414322-bb7956fc-e20a-48d9-bc17-6484e3ee438c.png)
+ 
 
 
 ### Revisión
