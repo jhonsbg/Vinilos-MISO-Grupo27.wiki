@@ -6,10 +6,9 @@ Detalle:
 | Descripción             | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | 
 | Criterios de aceptación | El usuario podrá consultar el listado con los artistas disponibles  |
 | | La lista debe de contener la misma cantidad de artistas de los que se encuentran en la base de datos|
-Mockups                 |
+Mockups                 | ![image](https://user-images.githubusercontent.com/68089493/197414380-b6fc63c6-c009-412c-a414-a5442d005106.png) ![image](https://user-images.githubusercontent.com/68089493/197414420-c14936f0-bddb-470d-993a-9cd08bba73f4.png)
 
 
-### Revisión
 
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
