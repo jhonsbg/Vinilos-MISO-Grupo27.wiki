@@ -6,8 +6,8 @@ Detalle:
 | Descripción             | Como coleccionista quiero agregar un album al listado. | 
 | Criterios de aceptación | El coleccionista podrá agregar uno o varios albumes. |
 | | El coleccionista podrá ver diferentes atributos como ; nombre, cover, fecha de lanzamiento, descripción, genero, record label|
-|La fecha de lanzamiento debería cumplir con un formato de fecha específico.|
-| El genero puede ser libre de elección|
+| |La fecha de lanzamiento debería cumplir con un formato de fecha específico.|
+| | El genero puede ser libre de elección|
 Mockups                 ||
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
