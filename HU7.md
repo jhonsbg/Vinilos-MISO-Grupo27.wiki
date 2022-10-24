@@ -10,7 +10,6 @@ Detalle:
 | | El genero puede ser libre de elección|
 |Mockups                 | ![imagen](https://user-images.githubusercontent.com/98822569/197430761-36b31ab7-d276-4180-93ec-f72dc758cfe0.png)
 ![imagen](https://user-images.githubusercontent.com/98822569/197430795-71651615-42a0-4a0f-b796-32287070ce94.png)
-|
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
 |---------------|-------------------------------------------|------------------|
