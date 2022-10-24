@@ -6,8 +6,7 @@ Detalle:
 | Descripción             | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | 
 | Criterios de aceptación | El usuario podrá consultar el listado de coleccionistas|
 | | Atributos en el listado de los coleccionistas; nombre, telefono, email |
-|Mockups   | ![imagen](https://user-images.githubusercontent.com/98822569/197431086-67645279-7612-41ff-8e36-313e72fc86fb.png) 
-![imagen](https://user-images.githubusercontent.com/98822569/197431248-95922104-59ad-42b7-bdb8-b967bc30e408.png)
+|Mockups   | ![imagen](https://user-images.githubusercontent.com/98822569/197431086-67645279-7612-41ff-8e36-313e72fc86fb.png) ![imagen](https://user-images.githubusercontent.com/98822569/197431248-95922104-59ad-42b7-bdb8-b967bc30e408.png)
 
 
 ### Revisión
