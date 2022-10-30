@@ -7,7 +7,7 @@
 * [Diseño-UX-UI](Diseño-UX-UI)
 
 ### Sprint 1
-
+* [Arquitectura](HU1-Arquitectura)
 ### Sprint 2
 
 ### Sprint 3
