@@ -1,4 +1,4 @@
-# Lsitado de Funcionalidades
+# Listado de Funcionalidades
 
 
 # Modelo GUI
