@@ -1,5 +1,6 @@
 # Listado de Funcionalidades
 
+![imagen](https://user-images.githubusercontent.com/98822569/198920792-5ab669f2-31f4-4a99-9472-da5deecf2d03.png)
 
 # Modelo GUI
 
