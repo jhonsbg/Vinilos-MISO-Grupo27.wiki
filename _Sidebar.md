@@ -9,6 +9,7 @@
 
 ### Sprint 1
 * [Arquitectura HU1](HU1-Arquitectura)
+* [Artefactos de Prueba](Artefactos-de-prueba)
 ### Sprint 2
 
 ### Sprint 3
