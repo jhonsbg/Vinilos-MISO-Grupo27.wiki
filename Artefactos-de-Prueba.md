@@ -21,3 +21,4 @@
 
 # Modelo de Dominio
 
+![imagen](https://user-images.githubusercontent.com/98822569/198924143-53006e45-283e-49ec-bca6-d89dd68ae3c1.png)
