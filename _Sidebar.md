@@ -11,7 +11,7 @@
 * [Arquitectura HU1](HU1-Arquitectura)
 * [Arquitectura HU3](HU3-Arquitectura)
 * [Artefactos de Prueba](Artefactos-de-prueba)
-* [Estrategias de prueba]()
+* [Estrategias de prueba](Estrategias-de-pruebas)
 
 ### Sprint 2
 
