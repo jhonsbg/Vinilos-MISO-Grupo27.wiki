@@ -1,13 +1,10 @@
-# Diagrama Funcional
-![funcional](https://user-images.githubusercontent.com/89486978/198901392-e2a44669-1866-4401-95b0-e3e34299a95f.png)
-
-
 # Vista de despliegue
-![Despliegue](https://user-images.githubusercontent.com/89486978/198901785-4be762ec-7bf8-4651-9343-2fce930214f7.png)
+![Diagrama Despliegue](https://user-images.githubusercontent.com/98657762/200214665-2f9b34f4-0318-4d17-b77d-9d70eef1b907.png)
 
 # Vista de Información
 
 ![Informacion](https://user-images.githubusercontent.com/89486978/198901717-f0d97491-7a8f-4f5f-8d82-cecfe00e36b7.png)
 
-# Vista de Concurrencia 
-![Concurrencia](https://user-images.githubusercontent.com/89486978/198901900-d681b7fd-f335-4608-a4c7-32c9c9949baa.png)
+# Diagrama de Clases y Capas Desarrollo Movil 
+
+![album_arquitectura](https://user-images.githubusercontent.com/98657762/200213923-e6895559-cc21-4358-8ad1-eb3254cc909d.png)
