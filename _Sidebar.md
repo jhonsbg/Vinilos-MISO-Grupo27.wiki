@@ -12,6 +12,7 @@
 * [Arquitectura HU3](HU3-Arquitectura)
 * [Artefactos de Prueba](Artefactos-de-prueba)
 * [Estrategias de prueba](Estrategias-de-pruebas)
+* [APK]()
 
 ### Sprint 2
 
