@@ -15,5 +15,12 @@
 * [APK]()
 
 ### Sprint 2
+* [Arquitectura HU2]()
+* [Arquitectura HU5]()
+* [Arquitectura HU7]()
+* [Artefactos de Prueba](Artefactos-de-prueba)
+* [Estrategias de prueba](Estrategias-de-pruebas)
+* [APK]()
+* [Perfilamiento]()
 
 ### Sprint 3
