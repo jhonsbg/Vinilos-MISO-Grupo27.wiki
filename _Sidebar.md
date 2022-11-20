@@ -16,7 +16,7 @@
 
 ### Sprint 2
 * [Arquitectura HU2]()
-* [Arquitectura HU5]()
+* [Arquitectura HU5](HU5-Arquitectura)
 * [Arquitectura HU7](HU7-Arquitectura)
 * [Artefactos de Prueba](Artefactos-de-prueba)
 * [Estrategias de prueba](Estrategias-de-pruebas)
