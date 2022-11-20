@@ -21,6 +21,6 @@
 * [Artefactos de Prueba](Artefactos-de-prueba)
 * [Estrategias de prueba](Estrategias-de-pruebas)
 * [APK]()
-* [Perfilamiento]()
+* [Perfilamiento](Perfilamiento)
 
 ### Sprint 3
