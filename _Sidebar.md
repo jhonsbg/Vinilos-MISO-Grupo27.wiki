@@ -25,5 +25,7 @@
 * [Estrategias de prueba](Estrategias-de-pruebas)
 * [APK]()
 * [Perfilamiento](Perfilamiento)
+* [Acta primera reunión Sprint 2](https://github.com/jhonsbg/Vinilos-MISO-Grupo27/files/10051951/Acta.de.reunion.Sprint.2.Desarrollo.de.Moviles.Grupo.27.pdf)
+
 
 ### Sprint 3
