@@ -14,7 +14,7 @@
 * [Estrategias de prueba](Estrategias-de-pruebas)
 * [APK]()
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
-* [Reflexión de la estimación]()
+* [Reflexión de la estimación](Reflexión-de-la-estimación-Sprint-1)
 * [Gráfica de velocidad](Grafica-Velocidad-Sprint-1)
 
 ### Sprint 2
