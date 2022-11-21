@@ -13,7 +13,7 @@
 * [Artefactos de Prueba](Artefactos-de-prueba)
 * [Estrategias de prueba](Estrategias-de-pruebas)
 * [APK]()
-* [Retrospectiva Sprint 1]()
+* [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
 ### Sprint 2
 * [Arquitectura HU2](HU2-Arquitectura)
