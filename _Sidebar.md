@@ -14,6 +14,7 @@
 * [Estrategias de prueba](Estrategias-de-pruebas)
 * [APK]()
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
+* [Gráfica de velocidad]()
 
 ### Sprint 2
 * [Arquitectura HU2](HU2-Arquitectura)
