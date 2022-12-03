@@ -1,6 +1,6 @@
 Perfilamiento realizado a partir de la herramienta "Profile" de la plataforma Android Studio. La aplicación fue ejecutada en un dispositivo fisico, especificamente un Samsung A22.
 
-## Inicio de la aplicación 
+# Inicio de la aplicación 
 ![image](https://user-images.githubusercontent.com/68089493/205464637-fad12bfa-27b8-40f1-a252-e190caa7a322.png)
 
 ### CPU
@@ -12,7 +12,7 @@ Perfilamiento realizado a partir de la herramienta "Profile" de la plataforma An
 ### Energy
 ![image](https://user-images.githubusercontent.com/68089493/205464692-14daa76f-f70b-4a4c-a6bd-dcd807533671.png)
 
-## Listar Álbum
+# Listar Álbum
 ![image](https://user-images.githubusercontent.com/68089493/205464798-6ddb285f-d14e-4524-9a6d-39bc6d5a998a.png)
 
 ### CPU
@@ -27,7 +27,7 @@ Perfilamiento realizado a partir de la herramienta "Profile" de la plataforma An
 ### Network
 ![image](https://user-images.githubusercontent.com/68089493/205464838-d14ecf47-33eb-4e52-bf47-0ce7ea29cb70.png)
 
-## Detalle Álbum
+# Detalle Álbum
 ![image](https://user-images.githubusercontent.com/68089493/205464884-5878c7f2-70cf-4b4d-a067-2f1e41155d0a.png)
 
 ### CPU
@@ -42,7 +42,7 @@ Perfilamiento realizado a partir de la herramienta "Profile" de la plataforma An
 ### Network
 ![image](https://user-images.githubusercontent.com/68089493/205464875-1e583608-8732-4423-b83a-0013f1c1719b.png)
 
-## Crear Álbum
+# Crear Álbum
 ![image](https://user-images.githubusercontent.com/68089493/205465170-2b223f31-05b5-4b82-be3a-73aa9b8ccca0.png)
 
 ### CPU
