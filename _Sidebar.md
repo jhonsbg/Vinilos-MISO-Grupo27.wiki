@@ -27,6 +27,7 @@
 * [Video Entrega](Video-Entrega)
 * [Acta primera reunión Sprint 2](https://github.com/jhonsbg/Vinilos-MISO-Grupo27/files/10051951/Acta.de.reunion.Sprint.2.Desarrollo.de.Moviles.Grupo.27.pdf)
 * [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
+* [Reflexión de la estimación](Reflexión-de-la-estimación-Sprint-2)
 
 
 ### Sprint 3
