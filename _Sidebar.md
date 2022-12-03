@@ -31,3 +31,4 @@
 * [Gráfica de velocidad](Grafica-Velocidad-Sprint-2)
 
 ### Sprint 3
+* [Perfilamiento](Perfilamiento-Sprint-3)
