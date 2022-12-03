@@ -9,3 +9,33 @@
 
 ### Energy
 ![image](https://user-images.githubusercontent.com/68089493/205464692-14daa76f-f70b-4a4c-a6bd-dcd807533671.png)
+
+## Listar Álbum
+![image](https://user-images.githubusercontent.com/68089493/205464798-6ddb285f-d14e-4524-9a6d-39bc6d5a998a.png)
+
+### CPU
+![image](https://user-images.githubusercontent.com/68089493/205464806-4789ccf3-45c3-43f4-8121-851070e2b349.png)
+
+### Memory
+![image](https://user-images.githubusercontent.com/68089493/205464812-4892c0f4-868b-4570-802e-014e15c7099e.png)
+
+### Energy
+![image](https://user-images.githubusercontent.com/68089493/205464824-884c89fe-1611-4ea6-a0c6-f2129afe5249.png)
+
+### Network
+![image](https://user-images.githubusercontent.com/68089493/205464838-d14ecf47-33eb-4e52-bf47-0ce7ea29cb70.png)
+
+## Detalle Álbum
+![image](https://user-images.githubusercontent.com/68089493/205464884-5878c7f2-70cf-4b4d-a067-2f1e41155d0a.png)
+
+### CPU
+![image](https://user-images.githubusercontent.com/68089493/205464910-48a6e935-1b31-411e-ac68-d54b5c0e6516.png)
+
+### Memory
+![image](https://user-images.githubusercontent.com/68089493/205464915-f327225d-6232-425c-808c-ea464678835a.png)
+
+### Energy
+![image](https://user-images.githubusercontent.com/68089493/205464925-f3281f18-a39e-4fac-bfdb-68afb993ee86.png)
+
+### Network
+![image](https://user-images.githubusercontent.com/68089493/205464875-1e583608-8732-4423-b83a-0013f1c1719b.png)
