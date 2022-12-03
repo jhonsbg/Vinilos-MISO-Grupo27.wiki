@@ -1,5 +1,12 @@
 Perfilamiento realizado a partir de la herramienta "Profile" de la plataforma Android Studio. La aplicación fue ejecutada en un dispositivo fisico, especificamente un Samsung A22.
 
+Para esta prueba se contemplan cuatro funcionalidades principales que representan la mayoria de las funcionalidades disponibles en la aplicación 
+* Inicio de la aplicación
+* Listar Álbum
+* Detalle álbum
+* Crear álbum
+De cada una de ellas se muestra el comportanmiento de la CPU, memoria Ram, energia consumida y red.
+
 # Inicio de la aplicación 
 ![image](https://user-images.githubusercontent.com/68089493/205464637-fad12bfa-27b8-40f1-a252-e190caa7a322.png)
 
