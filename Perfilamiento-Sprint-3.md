@@ -1,3 +1,5 @@
+Perfilamiento realizado a partir de la herramienta "Profile" de la plataforma Android Studio. La aplicación fue ejecutada en un dispositivo fisico, especificamente un Samsung A22.
+
 ## Inicio de la aplicación 
 ![image](https://user-images.githubusercontent.com/68089493/205464637-fad12bfa-27b8-40f1-a252-e190caa7a322.png)
 
