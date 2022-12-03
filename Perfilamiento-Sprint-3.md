@@ -39,3 +39,18 @@
 
 ### Network
 ![image](https://user-images.githubusercontent.com/68089493/205464875-1e583608-8732-4423-b83a-0013f1c1719b.png)
+
+## Crear Álbum
+![image](https://user-images.githubusercontent.com/68089493/205465170-2b223f31-05b5-4b82-be3a-73aa9b8ccca0.png)
+
+### CPU
+![image](https://user-images.githubusercontent.com/68089493/205465191-c98a81ed-0ef0-4e14-a876-244bec27ce3a.png)
+
+### Memory
+![image](https://user-images.githubusercontent.com/68089493/205465205-9d23eb2e-3157-452a-834c-7d84dfa85caa.png)
+
+### Energy
+![image](https://user-images.githubusercontent.com/68089493/205465229-fee5d7ae-37dc-450c-ba34-6f0e93297b95.png)
+
+### Network
+![image](https://user-images.githubusercontent.com/68089493/205465260-c3f966f7-f840-4b7c-bb3b-8f23f19034fa.png)
