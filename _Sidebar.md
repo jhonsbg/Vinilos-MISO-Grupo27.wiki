@@ -36,5 +36,6 @@
 * [Arquitectura HU8](HU8-Arquitectura)
 * [Perfilamiento](Perfilamiento-Sprint-3)
 * [Accesibilidad](Accesibilidad-Spring-3)
+* [Acta Reunión semana 7](Acta-Reunión-Semana-7)
 * [APK](APK-Sprint-3)
 * [Buenas prácticas ANR, Accessibilidad y Consumo Memoria](APK-Sprint-3)
