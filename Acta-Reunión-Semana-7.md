@@ -4,3 +4,4 @@ Como evidencia de Reunión se considera la reunión sostenida por medio de Slack
 
 Finalmente se considera el siguiente acta con los compromisos a realizar por parte de cada uno de los integrantes del equipo:
 
+[Acta de reunión Sprint 3 Desarrollo de Móviles Grupo 27.pdf](https://github.com/jhonsbg/Vinilos-MISO-Grupo27/files/10149683/Acta.de.reunion.Sprint.3.Desarrollo.de.Moviles.Grupo.27.pdf)
