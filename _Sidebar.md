@@ -37,6 +37,7 @@
 * [Perfilamiento](Perfilamiento-Sprint-3)
 * [Accesibilidad](Accesibilidad-Spring-3)
 * [Acta Reunión semana 7](Acta-Reunión-Semana-7)
+* [Artefactos de Prueba](Artefactos-de-prueba)
 * [Estrategias de prueba](Estrategia-de-Pruebas-S3)
 * [APK](APK-Sprint-3)
 * [Buenas prácticas ANR y Consumo Memoria](ANR-Y-Memoria)
