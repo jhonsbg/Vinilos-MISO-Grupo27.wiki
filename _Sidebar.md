@@ -39,4 +39,4 @@
 * [Acta Reunión semana 7](Acta-Reunión-Semana-7)
 * [Estrategias de prueba](Estrategia-de-Pruebas-S3)
 * [APK](APK-Sprint-3)
-* [Buenas prácticas ANR, Accessibilidad y Consumo Memoria](APK-Sprint-3)
+* [Buenas prácticas ANR y Consumo Memoria](ANR-Y-Memoria)
