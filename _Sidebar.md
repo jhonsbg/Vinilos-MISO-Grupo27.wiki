@@ -37,3 +37,4 @@
 * [Perfilamiento](Perfilamiento-Sprint-3)
 * [Accesibilidad](Accesibilidad-Spring-3)
 * [APK](APK-Sprint-3)
+* [Buenas prácticas ANR, Accessibilidad y Consumo Memoria](APK-Sprint-3)
