@@ -31,7 +31,8 @@
 * [Gráfica de velocidad](Grafica-Velocidad-Sprint-2)
 
 ### Sprint 3
-* [Perfilamiento](Perfilamiento-Sprint-3)
 * [Arquitectura HU4](HU4-Arquitectura)
 * [Arquitectura HU6](HU6-Arquitectura)
 * [Arquitectura HU8](HU8-Arquitectura)
+* [Perfilamiento](Perfilamiento-Sprint-3)
+* [Accesibilidad](Accesibilidad-Spring-3)
