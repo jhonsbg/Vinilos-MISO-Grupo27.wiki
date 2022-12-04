@@ -36,4 +36,4 @@
 * [Arquitectura HU8](HU8-Arquitectura)
 * [Perfilamiento](Perfilamiento-Sprint-3)
 * [Accesibilidad](Accesibilidad-Spring-3)
-* [APK](APK-Sprint-2)
+* [APK](APK-Sprint-3)
