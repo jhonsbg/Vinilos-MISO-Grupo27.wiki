@@ -34,4 +34,4 @@
 * [Perfilamiento](Perfilamiento-Sprint-3)
 * [Arquitectura HU4](HU4-Arquitectura)
 * [Arquitectura HU6](HU6-Arquitectura)
-* [Arquitectura HU8](HU7-Arquitectura)
+* [Arquitectura HU8](HU8-Arquitectura)
