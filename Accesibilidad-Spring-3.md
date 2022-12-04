@@ -90,4 +90,3 @@ Con respecto a lo que se realizó anteriormente en las optimizaciones no nos lan
 ![2f055357-b876-49bd-88f7-09494c1419ed](https://user-images.githubusercontent.com/68089493/205519163-f3b02ed1-ece7-4e20-9643-9ed2508fc5dd.jpg)
 
 ![668e21fb-5b44-456c-82ec-716c13936ded](https://user-images.githubusercontent.com/68089493/205519171-1dd7a320-350a-48b0-b7cd-678e9ed528cb.jpg)
-
