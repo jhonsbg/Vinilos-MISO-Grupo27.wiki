@@ -5,4 +5,4 @@
 ![Diagrama info](https://user-images.githubusercontent.com/98657762/202952592-419a37c9-d8df-413b-94a7-ef880021a7e0.png)
 
 # Diagrama de Clases y Capas Desarrollo Movil 
-![arquitectura_artista](https://user-images.githubusercontent.com/98657762/202952669-14cc6332-8be2-40f4-bd0f-06d2206fc5a2.png)
+![arquitectura_artista](https://user-images.githubusercontent.com/98657762/205470743-b59eb6dd-750c-416b-8097-e90ba7f4d015.png)
