@@ -39,5 +39,6 @@
 * [Acta Reunión semana 7](Acta-Reunión-Semana-7)
 * [Artefactos de Prueba](Artefactos-de-prueba)
 * [Estrategias de prueba](Estrategia-de-Pruebas-S3)
+* [Video Entrega](Video-Entrega-W3)
 * [APK](APK-Sprint-3)
 * [Buenas prácticas ANR y Consumo Memoria](ANR-Y-Memoria)
